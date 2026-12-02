@@ -48,6 +48,7 @@ public class PacMan extends JPanel implements ActionListener, KeyListener{
                     updateVelocity();
                     break;
                 }
+
             }
         }
 
